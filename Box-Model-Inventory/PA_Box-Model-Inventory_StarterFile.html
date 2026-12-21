@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!--
+        Assignment: 1.7 Performance Assessment: Box Model Inventory
+        Author: James Terrazas
+        Date: 12/20/2026
+        Purpose: Create a figurine inventory using semantic HTML elements and CSS box model properties
+    -->
+    <meta charset="UTF-8">
+    <title>Box Model Inventory</title>
+
+    <style>
+        /* Styles the page header */
+        header {
+            padding: 20px;
+            margin-bottom: 15px;
+            border: 2px solid black;
+        }
+
+        /* Styles the figurine inventory section */
+        section {
+            padding: 20px;
+            margin: 15px;
+            border: 2px solid black;
+        }
+
+        /* Styles the collector tips section */
+        aside {
+            padding: 15px;
+            margin: 15px;
+            border: 2px solid black;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Page Header -->
+    <header>
+        <h1>Figurine Inventory</h1>
+    </header>
+
+    <!-- Navigation Menu -->
+    <nav>
+        <ul>
+            <li><a href="#home">Main</a></li>
+            <li><a href="#table">Inventory</a></li>
+            <li><a href="#tips">Collector Tips</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <main id="home">
+        <!-- Figurine Inventory -->
+        <section>
+            <h2>Anime Figurine Collection</h2>
+            <!-- Inventory Table -->
+            <table border="1" id="table">
+                <tr>
+                    <th>Figurine</th>
+                    <th>Anime Series</th>
+                    <th>Price</th>
+                </tr>
+                <tr>
+                    <td>Goku</td>
+                    <td>Dragon Ball Z</td>
+                    <td>$29.99</td>
+                </tr>
+                <tr>
+                    <td>Naruto</td>
+                    <td>Naruto Shippuden</td>
+                    <td>$24.99</td>
+                </tr>
+                <tr>
+                    <td>Luffy</td>
+                    <td>One Piece</td>
+                    <td>$49.99</td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- Collector Tips -->
+        <aside id="tips">
+            <h2>Collector Tips</h2>
+            <p>Keep figurines away from direct sunlight and dust
+                to maintain their condition and value.</p>
+        </aside>
+
+    </main>
+
+    <!-- Page Footer -->
+    <footer style="text-align: center; font-size: 14px;">
+        <p>&copy; 2026 Box Model Inventory</p>
+        <p>Created by Jamter1619</p>
+    </footer>
+
+</body>
+
+</html>
