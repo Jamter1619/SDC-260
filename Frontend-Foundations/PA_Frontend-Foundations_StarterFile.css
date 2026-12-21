@@ -1,0 +1,76 @@
+/*
+    Assignment: Performance Assessment: Frontend Foundations
+    Author: James Terrazas
+    Date: 12/20/2026
+    Purpose: Apply thematic colors and styling to the collectable books and comics webpage.
+*/
+
+/* Structural Properties */
+body {
+    font-family: Arial, sans-serif;
+}
+
+.collection-grid {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.book-card {
+    display: inline-block;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+input,
+select,
+button {
+    display: block;
+}
+
+/* Thematic Colors */
+
+/* Page background and text */
+body {
+    background-color: #f5f0e6;
+    color: #3e2723;
+}
+
+/* Header colors */
+.hero {
+    background-color: #3e2723;
+    color: white;
+}
+
+/* Book card colors and left border */
+.book-card {
+    background-color: white;
+    color: #3e2723;
+    border-left-color: #8b4513;
+}
+
+/* Collection statistics colors */
+.stats {
+    background-color: #e8dcc8;
+    color: #3e2723;
+}
+
+/* Sign-up form colors */
+form {
+    background-color: #e8dcc8;
+    color: #3e2723;
+}
+
+/* Submit button colors */
+button {
+    background-color: #8b4513;
+    color: white;
+}
+
+/* Footer colors */
+footer {
+    background-color: #3e2723;
+    color: white;
+}
